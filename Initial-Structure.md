@@ -1,4 +1,4 @@
-## Initial structure:
+### Basic Requirements
 The main goal is to keep the application simple and very very easy to use, so that it can hit the target audience with ease. The friction between the application interface and useability should be as low as possible. Therefore, all the main features will be front and center, and then the other features which are not directly used will be hidden in a hamburger menu.
 
 * Main Menu
