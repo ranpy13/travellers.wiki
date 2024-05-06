@@ -3,7 +3,17 @@ So, first things first, what are the features that are required for this applica
 
 ## Basic functionality
 * Authentication and identity
+    - Mobile based authentication preferred
+    - OTP authentication
+    - mobile number used for registration 
+    - unique user identity for the user
 * From and To interface
+    - Multiple Vehicle options for renting:
+    - Auto, Bikes, Bus, Taxi, Trucks etc.
+* Ad based revenue model:
+    - Small advertisement spots
+    - Premium membership plans for removing advertisements
+    - prioritized perks and rebates  
 * Seat selector
 * Fare calculator
 * Payment verification
